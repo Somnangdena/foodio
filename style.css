@@ -1,0 +1,251 @@
+:root{
+    --primary-color: #ff511c;
+}
+
+*,::before,::after{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    font-size: 62.5%;
+}
+body{
+    margin: 0 10rem;
+    background-color: #ffeae0;
+}
+
+/* ==========MENU=========== */
+.nav{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 3rem 0;
+}
+
+.nav .logo h1{
+    font-weight: 600;
+    font-family: sans-serif;
+    color: #000000;
+    font-size: 3.5rem;
+}
+.nav .logo b{
+    color: var(--primary-color);
+}
+.nav ul{
+    display: flex;
+    list-style: none;
+}
+.nav ul li{
+    margin-right: 3rem;
+}
+.nav ul li a{
+    text-decoration: none;
+    color: #000000;
+    font-weight: 500;
+    font-family: sans-serif;
+    font-size: 1.7rem;
+}
+
+/* =========Active=========== */
+.nav ul .active::after{
+    content: "";
+    width: 50%;
+    height: 0.3rem;
+    background-color: var(--primary-color);
+    display: flex;
+    position: relative;
+    margin-left: 1rem;
+}
+
+/* ==========Input============= */
+
+input{
+    padding: 1rem 2rem;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 1.7rem;
+}
+.signin{
+    background-color: transparent;
+    border: none;
+}
+.signup{
+    background-color: var(--primary-color);
+    color: #ffffff;
+    outline: none;
+    border: none;
+    border-radius: 5px;
+}
+
+/* ==========Content========== */
+
+.content{
+    display: grid;
+    grid-template-columns: 50% auto;
+    gap: 3rem;
+    margin-top: 12rem;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+/* #Context Text */
+/* ==========Left side============ */
+.content .content-left{
+    display: block;
+    width: 100%;
+}
+.content .content-left .info{
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.content .content-left .info h2{
+    font-size: 6rem;
+    font-family: sans-serif;
+    margin-bottom: 3rem;
+}
+.content .content-left .info p{
+    font-size: 2.3rem;
+    line-height: 2pc;
+    margin-bottom: 3rem;
+    font-family: sans-serif;
+}
+
+/* #Context */
+/* ==========Button============ */
+.content .content-left button{
+    padding: 1rem 2.3rem;
+    font-size: 1.7rem;
+    background-color: var(--primary-color);
+    color: #ffffff;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+/* #Context Image */
+/* ==========right side============ */
+.content .content-right{
+    display: block;
+    width: 100%;
+}
+.content .content-right img{
+    max-width: 400px;
+    position: relative;
+    animation: rotate 10s linear infinite;
+}
+
+/* #Context Image */
+/* ==========animation============ */
+
+@keyframes rotate {
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+
+
+/* =========cards============= */
+.category{
+    width: 100%;
+    display: flex;
+    margin-bottom: 50px;
+    justify-content: center;
+}
+
+.category .list-item{
+    width: 90%;
+    position: relative;
+    margin-top: 50px;
+}
+
+.category .list-item h3{
+    font-size: 2rem;
+    font-weight: 600;
+    font-family: sans-serif;
+    margin-bottom: 70px;
+}
+
+.category .list-item .card-list{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.category .card-list .card{
+    width: 200px;
+    height: auto;
+    display: block;
+    padding: 10px;
+    border-radius: 10px;
+    position: relative;
+    background: #ffffff;
+    outline: 2px solid #faaf96;
+}
+
+.category .card-list .card img{
+    width: 100px;
+    height: auto;
+    bottom: 165px;
+    left: 50px;
+    object-fit: cover;
+    object-position: center;
+    background-repeat: no-repeat;
+    position: absolute;
+    box-shadow: 0 20px 20px #faaf96;
+    border-radius: 50%;
+}
+
+.category .card-list .card .food-title{
+    padding: 4rem 0 1rem;
+}
+
+.category .card-list .card .food-title h1{
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.6rem;
+    font-family: sans-serif;
+}
+
+.category .card .desc-food p{
+    font-size: 1.3rem;
+    text-align: center;
+    font-weight: 500;
+    margin-bottom: 20px;
+    line-height: 1.4;
+    font-family: sans-serif;
+}
+
+.category .card .price{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.category .card .price span{
+    font-weight: 600;
+    font-family: sans-serif;
+    font-size: 2rem;
+}
+
+.category .card .price span .plus-icon{
+    color: var(--primary-color);
+    cursor: pointer;
+}
+
+
+/* #####33 scroll-bar */
+
+::-webkit-scrollbar{
+    width: 10px;
+}
+
+::-webkit-scrollbar-thumb{
+    border-radius: 20px;
+    background-color: var(--primary-color);
+}
